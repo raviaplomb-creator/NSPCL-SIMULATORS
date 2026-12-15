@@ -1,0 +1,10 @@
+
+
+How to read the curves
+
+X4–X7 show instantaneous nominal comparisons. DCS deadbands are listed on the graphs. Green = nominal criterion fulfilled; red = not fulfilled. Blue dot = selected condition. X1 compares steam temperature with metal; X2 compares saturation temperature with metal; X3 compares steam temperature with saturation temperature. X2 pressure view is the same criterion expressed in pressure units.
+
+Training only, not a plant operating instruction. X1 uses the average steam temperature input; X3 uses ESV1 temperature. This model assumes both are equal to the common slider. ESV2 X3 logic has not been independently verified. Gauge pressure conversion assumes 1.01325 bar atmospheric pressure and standard water saturation correlation. Comparator hysteresis, signal quality, forced status, other permissives and actual valve commands are excluded. The source saturation calculation has not been verified. Curves use extracted Normal mode breakpoints; shaft inputs cover 0–600°C. X4–X7 plots include the recorded curve endpoints. All comparisons are strict nominal inequalities.
+
+
+Unit 2 SH outlet temperatures substitute for turbine inlet MS temperatures. Recorded valve mapping and RH pressure identification remain unverified.
